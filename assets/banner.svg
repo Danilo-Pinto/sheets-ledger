@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f2e1f"/><stop offset="1" stop-color="#123a5c"/>
+  </linearGradient></defs>
+  <rect width="1200" height="320" fill="url(#g)"/>
+  <g opacity="0.25" stroke="#34a853" fill="none">
+    <path d="M760 40h400M760 90h400M760 140h400M760 190h400M760 240h400M760 40v200M860 40v200M960 40v200M1060 40v200"/>
+  </g>
+  <text x="70" y="130" font-family="monospace" font-size="72" font-weight="bold" fill="#ffffff">sheets-ledger</text>
+  <text x="74" y="185" font-family="monospace" font-size="30" fill="#a7f3c9">Google Sheets as an improvised backend</text>
+  <text x="74" y="245" font-family="monospace" font-size="24" fill="#cbd5e1">Node · Express · CRUD · demo mode, zero credentials</text>
+</svg>
