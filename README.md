@@ -2,6 +2,13 @@
 
 # sheets-ledger
 
+[![CI](https://github.com/Danilo-Pinto/sheets-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/Danilo-Pinto/sheets-ledger/actions/workflows/ci.yml)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 An expense-tracker REST API that uses **Google Sheets as an improvised backend**: every expense is a row in a spreadsheet, so the "database" can be opened, read and edited by anyone with the link — no database server to run.
 
 No Google account? It still runs: without credentials the API falls back to a **demo mode** backed by a local JSON file, with the exact same endpoints.
@@ -77,4 +84,4 @@ Node.js · Express · Google Sheets API (`googleapis`) · Docker · GitHub Actio
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
